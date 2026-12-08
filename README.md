@@ -55,8 +55,14 @@ The analyzer processes authentication records and generates a summary containing
 - Malformed entries
 - Suspicious users
 
-## Ethical Statement
-This project is developed for educational and cybersecurity training purposes. All sample log entries are fictional and used only for authorized learning and testing.
+## Legal and Ethical Notice
+
+Scanning or attacking systems that you do not own
+or do not have explicit permission to test is illegal.
+
+This project uses only generated sample authentication
+logs with fictional usernames and private IP addresses.
+It is developed strictly for educational purposes.
 
 ## Author
 Cybersecurity Internship Project
