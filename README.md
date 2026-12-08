@@ -20,6 +20,8 @@ SecureLog is a Python-based authentication log analyzer developed to monitor and
 - Visual Studio Code
 
 ## Project Structure
+
+```text
 SecureLog-Analyzer/
 │
 ├── logentry.py
@@ -31,6 +33,7 @@ SecureLog-Analyzer/
     ├── 03-failed-attempts.png
     ├── 04-suspicious-users.png
     └── 05-file-error-handling.png
+```
 
 ## How to Run
 1. Install Python 3.
