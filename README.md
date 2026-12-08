@@ -1,2 +1,55 @@
-# SecureLog-Analyzer
-A Python-based authentication log analyzer for detecting failed login attempts and suspicious users.
+
+# SecureLog - Authentication Log Analyzer
+
+## Project Overview
+SecureLog is a Python-based authentication log analyzer developed to monitor and analyze login activities. It identifies successful and failed login attempts, extracts important information, and detects potentially suspicious users.
+
+## Key Features
+- Extracts timestamps, usernames, IP addresses, and login statuses using Regular Expressions.
+- Counts successful and failed login attempts.
+- Detects malformed log entries.
+- Tracks failed login attempts for each user.
+- Identifies suspicious users with 3 or more failed login attempts.
+- Handles missing log files with proper error messages.
+
+## Technologies Used
+- Python 3
+- Regular Expressions (Regex)
+- Dictionaries and Lists
+- File Handling
+- Visual Studio Code
+
+## Project Structure
+```text
+SecureLog-Analyzer/
+│
+├── logentry.py
+├── sample_auth.log
+└── README.md
+```
+
+## How to Run
+1. Install Python 3.
+2. Download or clone this repository.
+3. Open the project folder in VS Code.
+4. Make sure `sample_auth.log` is in the same folder as `logentry.py`.
+5. Run the following command:
+
+```bash
+python logentry.py
+```
+
+## Security Analysis
+The analyzer processes authentication records and generates a summary containing:
+- Total log lines
+- Valid login records
+- Successful login attempts
+- Failed login attempts
+- Malformed entries
+- Suspicious users
+
+## Ethical Statement
+This project is developed for educational and cybersecurity training purposes. All sample log entries are fictional and used only for authorized learning and testing.
+
+## Author
+Cybersecurity Internship Project
